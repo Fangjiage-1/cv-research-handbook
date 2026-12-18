@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 297" width="940" height="297" role="img"><title>没有答案、多个答案和看不清</title><g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="940" height="297" rx="14" fill="#f6f9fb" stroke="none" stroke-width="2"/>
+<rect x="22" y="18" width="82" height="33" rx="8" fill="#142b44" stroke="none" stroke-width="2"/>
+<text x="63" y="42" fill="white" font-size="18" font-weight="700" text-anchor="middle">C11</text>
+<text x="122" y="42" fill="#142b44" font-size="22" font-weight="700" text-anchor="start">没有答案、多个答案和看不清</text>
+<text x="28" y="274" fill="#496479" font-size="17" font-weight="500" text-anchor="start">同一个问题“右边有几个圆？”遇到模糊边界时，先标出信息缺口。</text>
+<rect x="31" y="68" width="278" height="138" rx="8" fill="white" stroke="#e4edf2" stroke-width="2"/>
+<path d="M170 81 L170 190" stroke="#e4edf2" stroke-width="2" fill="none"/>
+<circle cx="93" cy="135" r="24" fill="#142b44"/>
+<rect x="211" y="110" width="47" height="47" rx="2" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="170" y="235" fill="#142b44" font-size="17" font-weight="600" text-anchor="middle">没有圆</text>
+<rect x="331" y="68" width="278" height="138" rx="8" fill="white" stroke="#e4edf2" stroke-width="2"/>
+<path d="M470 81 L470 190" stroke="#e4edf2" stroke-width="2" fill="none"/>
+<circle cx="393" cy="135" r="24" fill="#142b44"/>
+<circle cx="508" cy="135" r="22" fill="#00796f"/>
+<circle cx="565" cy="135" r="22" fill="#00796f"/>
+<text x="470" y="235" fill="#142b44" font-size="17" font-weight="600" text-anchor="middle">有两个圆</text>
+<rect x="631" y="68" width="278" height="138" rx="8" fill="white" stroke="#e4edf2" stroke-width="2"/>
+<path d="M770 81 L770 190" stroke="#e4edf2" stroke-width="2" fill="none"/>
+<circle cx="693" cy="135" r="24" fill="#142b44"/>
+<circle cx="808" cy="135" r="22" fill="#00796f"/>
+<circle cx="865" cy="135" r="22" fill="#00796f"/>
+<rect x="773" y="75" width="126" height="123" rx="3" fill="#496479" stroke="none" stroke-width="2"/>
+<text x="837" y="150" fill="white" font-size="36" font-weight="700" text-anchor="middle">?</text>
+<text x="770" y="235" fill="#142b44" font-size="17" font-weight="600" text-anchor="middle">局部被遮挡</text>
+</g></svg>

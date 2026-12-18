@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 365" width="920" height="365" role="img"><title>裁剪窗口切去左上角</title><g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="920" height="365" rx="14" fill="#f6f9fb" stroke="none" stroke-width="2"/>
+<rect x="22" y="18" width="82" height="33" rx="8" fill="#142b44" stroke="none" stroke-width="2"/>
+<text x="63" y="42" fill="white" font-size="18" font-weight="700" text-anchor="middle">P39</text>
+<text x="122" y="42" fill="#142b44" font-size="22" font-weight="700" text-anchor="start">裁剪窗口切去左上角</text>
+<rect x="92.66666666666669" y="85.00000000000001" width="290.66666666666663" height="217.99999999999997" rx="1" fill="white" stroke="#e4edf2" stroke-width="2"/>
+<rect x="141.11111111111114" y="123.75555555555556" width="193.77777777777777" height="169.55555555555554" rx="1" fill="#c4eae2" stroke="#00796f" stroke-width="2"/>
+<rect x="112.04444444444447" y="99.53333333333335" width="87.19999999999999" height="58.133333333333326" rx="1" fill="none" stroke="#b65a26" stroke-width="3"/>
+<text x="236" y="73" fill="#142b44" font-size="16" font-weight="700" text-anchor="middle">中心加宽高</text>
+<rect x="538.6666666666667" y="85.00000000000001" width="290.66666666666663" height="217.99999999999997" rx="1" fill="white" stroke="#e4edf2" stroke-width="2"/>
+<rect x="587.1111111111112" y="123.75555555555556" width="193.77777777777777" height="169.55555555555554" rx="1" fill="#c4eae2" stroke="#00796f" stroke-width="2"/>
+<rect x="601.6444444444445" y="128.60000000000002" width="87.19999999999999" height="58.133333333333326" rx="1" fill="none" stroke="#b65a26" stroke-width="3"/>
+<text x="682" y="73" fill="#142b44" font-size="16" font-weight="700" text-anchor="middle">左上加宽高</text>
+<text x="28" y="346" fill="#496479" font-size="16" font-weight="400" text-anchor="start">浅绿色为裁剪窗口，橙线为原始框。框可超出画布，面积只计算窗口内的部分。</text>
+</g></svg>

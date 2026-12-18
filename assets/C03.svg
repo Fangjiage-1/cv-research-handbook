@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 297" width="940" height="297" role="img"><title>一个权重的一次更新</title><g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="940" height="297" rx="14" fill="#f6f9fb" stroke="none" stroke-width="2"/>
+<rect x="22" y="18" width="82" height="33" rx="8" fill="#142b44" stroke="none" stroke-width="2"/>
+<text x="63" y="42" fill="white" font-size="18" font-weight="700" text-anchor="middle">C03</text>
+<text x="122" y="42" fill="#142b44" font-size="22" font-weight="700" text-anchor="start">一个权重的一次更新</text>
+<text x="28" y="274" fill="#496479" font-size="17" font-weight="500" text-anchor="start">负梯度对应正向更新。更新后概率改变，最终标签可能仍停留在阈值同一侧。</text>
+<rect x="28" y="78" width="201" height="147" rx="10" fill="white" stroke="#e4edf2" stroke-width="2"/>
+<text x="128" y="115" fill="#00796f" font-size="19" font-weight="700" text-anchor="middle">初始分数</text>
+<text x="128" y="162" fill="#142b44" font-size="22" font-weight="700" text-anchor="middle">2 × 0 = 0</text>
+<text x="128" y="199" fill="#496479" font-size="15" font-weight="400" text-anchor="middle">输入 2，权重为 0</text>
+<text x="241" y="159" fill="#00796f" font-size="23" font-weight="700" text-anchor="middle">→</text>
+<rect x="255" y="78" width="201" height="147" rx="10" fill="white" stroke="#e4edf2" stroke-width="2"/>
+<text x="355" y="115" fill="#142b44" font-size="19" font-weight="700" text-anchor="middle">正类概率</text>
+<text x="355" y="162" fill="#142b44" font-size="22" font-weight="700" text-anchor="middle">0.50</text>
+<text x="355" y="199" fill="#496479" font-size="15" font-weight="400" text-anchor="middle">目标值为 1</text>
+<text x="468" y="159" fill="#00796f" font-size="23" font-weight="700" text-anchor="middle">→</text>
+<rect x="482" y="78" width="201" height="147" rx="10" fill="white" stroke="#e4edf2" stroke-width="2"/>
+<text x="582" y="115" fill="#00796f" font-size="19" font-weight="700" text-anchor="middle">损失梯度</text>
+<text x="582" y="162" fill="#142b44" font-size="22" font-weight="700" text-anchor="middle">2 × (0.5 − 1)</text>
+<text x="582" y="199" fill="#496479" font-size="15" font-weight="400" text-anchor="middle">对权重求导得 −1</text>
+<text x="695" y="159" fill="#00796f" font-size="23" font-weight="700" text-anchor="middle">→</text>
+<rect x="709" y="78" width="201" height="147" rx="10" fill="white" stroke="#e4edf2" stroke-width="2"/>
+<text x="809" y="115" fill="#142b44" font-size="19" font-weight="700" text-anchor="middle">更新权重</text>
+<text x="809" y="162" fill="#142b44" font-size="22" font-weight="700" text-anchor="middle">0.10</text>
+<text x="809" y="199" fill="#496479" font-size="15" font-weight="400" text-anchor="middle">学习率为 0.1</text>
+</g></svg>

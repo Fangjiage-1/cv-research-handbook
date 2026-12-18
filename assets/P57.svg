@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 269" width="920" height="269" role="img"><title>未来词得分极高</title><g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="920" height="269" rx="14" fill="#f6f9fb" stroke="none" stroke-width="2"/>
+<rect x="22" y="18" width="82" height="33" rx="8" fill="#142b44" stroke="none" stroke-width="2"/>
+<text x="63" y="42" fill="white" font-size="18" font-weight="700" text-anchor="middle">P57</text>
+<text x="122" y="42" fill="#142b44" font-size="22" font-weight="700" text-anchor="start">未来词得分极高</text>
+<text x="269" y="83" fill="#142b44" font-size="18" font-weight="700" text-anchor="middle">仅挡填充</text>
+<text x="114" y="143" fill="#496479" font-size="16" font-weight="400" text-anchor="end">Q1</text>
+<text x="161.0" y="109" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">K1</text>
+<rect x="126.0" y="119" width="65.0" height="37" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="159.0" y="143" fill="white" font-size="16" font-weight="400" text-anchor="middle">1</text>
+<text x="231.0" y="109" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">K2</text>
+<rect x="196.0" y="119" width="65.0" height="37" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="229.0" y="143" fill="white" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<text x="301.0" y="109" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">K3</text>
+<rect x="266.0" y="119" width="65.0" height="37" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="299.0" y="143" fill="white" font-size="16" font-weight="400" text-anchor="middle">6</text>
+<text x="371.0" y="109" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">K4</text>
+<rect x="336.0" y="119" width="65.0" height="37" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="369.0" y="143" fill="white" font-size="16" font-weight="400" text-anchor="middle">2</text>
+<text x="114" y="187" fill="#496479" font-size="16" font-weight="400" text-anchor="end">Q2</text>
+<rect x="126.0" y="163" width="65.0" height="37" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="159.0" y="187" fill="white" font-size="16" font-weight="400" text-anchor="middle">3</text>
+<rect x="196.0" y="163" width="65.0" height="37" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="229.0" y="187" fill="white" font-size="16" font-weight="400" text-anchor="middle">5</text>
+<rect x="266.0" y="163" width="65.0" height="37" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="299.0" y="187" fill="white" font-size="16" font-weight="400" text-anchor="middle">9</text>
+<rect x="336.0" y="163" width="65.0" height="37" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="369.0" y="187" fill="white" font-size="16" font-weight="400" text-anchor="middle">1</text>
+<text x="705" y="83" fill="#142b44" font-size="18" font-weight="700" text-anchor="middle">叠加因果限制</text>
+<text x="550" y="143" fill="#496479" font-size="16" font-weight="400" text-anchor="end">Q1</text>
+<text x="597.0" y="109" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">K1</text>
+<rect x="562.0" y="119" width="65.0" height="37" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="595.0" y="143" fill="white" font-size="16" font-weight="400" text-anchor="middle">1</text>
+<text x="667.0" y="109" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">K2</text>
+<rect x="632.0" y="119" width="65.0" height="37" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<text x="665.0" y="143" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">×</text>
+<text x="737.0" y="109" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">K3</text>
+<rect x="702.0" y="119" width="65.0" height="37" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<text x="735.0" y="143" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">×</text>
+<text x="807.0" y="109" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">K4</text>
+<rect x="772.0" y="119" width="65.0" height="37" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<text x="805.0" y="143" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">×</text>
+<text x="550" y="187" fill="#496479" font-size="16" font-weight="400" text-anchor="end">Q2</text>
+<rect x="562.0" y="163" width="65.0" height="37" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="595.0" y="187" fill="white" font-size="16" font-weight="400" text-anchor="middle">3</text>
+<rect x="632.0" y="163" width="65.0" height="37" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="665.0" y="187" fill="white" font-size="16" font-weight="400" text-anchor="middle">5</text>
+<rect x="702.0" y="163" width="65.0" height="37" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<text x="735.0" y="187" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">×</text>
+<rect x="772.0" y="163" width="65.0" height="37" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<text x="805.0" y="187" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">×</text>
+<text x="28" y="250" fill="#496479" font-size="16" font-weight="400" text-anchor="start">格内数字为归一化前的分数。叉号表示不可见，不能当成数值零参与归一化。</text>
+</g></svg>

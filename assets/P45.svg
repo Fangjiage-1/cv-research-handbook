@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 365" width="920" height="365" role="img"><title>从拼接图中恢复局部目标</title><g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="920" height="365" rx="14" fill="#f6f9fb" stroke="none" stroke-width="2"/>
+<rect x="22" y="18" width="82" height="33" rx="8" fill="#142b44" stroke="none" stroke-width="2"/>
+<text x="63" y="42" fill="white" font-size="18" font-weight="700" text-anchor="middle">P45</text>
+<text x="122" y="42" fill="#142b44" font-size="22" font-weight="700" text-anchor="start">从拼接图中恢复局部目标</text>
+<rect x="56.333333333333314" y="85.0" width="363.33333333333337" height="218.0" rx="1" fill="white" stroke="#e4edf2" stroke-width="2"/>
+<rect x="238.0" y="194.0" width="181.66666666666669" height="109.0" rx="1" fill="#c4eae2" stroke="#00796f" stroke-width="2"/>
+<rect x="287.95833333333337" y="180.375" width="104.45833333333334" height="63.583333333333336" rx="1" fill="none" stroke="#b65a26" stroke-width="3"/>
+<text x="236" y="73" fill="#142b44" font-size="16" font-weight="700" text-anchor="middle">中心加宽高</text>
+<rect x="502.3333333333333" y="85.0" width="363.33333333333337" height="218.0" rx="1" fill="white" stroke="#e4edf2" stroke-width="2"/>
+<rect x="684.0" y="194.0" width="181.66666666666669" height="109.0" rx="1" fill="#c4eae2" stroke="#00796f" stroke-width="2"/>
+<rect x="786.1875" y="212.16666666666669" width="104.45833333333334" height="63.583333333333336" rx="1" fill="none" stroke="#b65a26" stroke-width="3"/>
+<text x="682" y="73" fill="#142b44" font-size="16" font-weight="700" text-anchor="middle">左上加宽高</text>
+<text x="28" y="346" fill="#496479" font-size="16" font-weight="400" text-anchor="start">浅绿色为裁剪窗口，橙线为原始框。框可超出画布，面积只计算窗口内的部分。</text>
+</g></svg>

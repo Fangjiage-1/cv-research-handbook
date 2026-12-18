@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 297" width="940" height="297" role="img"><title>同一批预测，两种汇总的方向相反</title><g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="940" height="297" rx="14" fill="#f6f9fb" stroke="none" stroke-width="2"/>
+<rect x="22" y="18" width="82" height="33" rx="8" fill="#142b44" stroke="none" stroke-width="2"/>
+<text x="63" y="42" fill="white" font-size="18" font-weight="700" text-anchor="middle">C10</text>
+<text x="122" y="42" fill="#142b44" font-size="22" font-weight="700" text-anchor="start">同一批预测，两种汇总的方向相反</text>
+<text x="28" y="274" fill="#496479" font-size="17" font-weight="500" text-anchor="start">每幅图算一次时甲领先。把所有像素合在一起时乙领先。两种口径使用完全相同的预测。</text>
+<text x="192" y="91" fill="#142b44" font-size="18" font-weight="600" text-anchor="end">逐图平均 · 甲</text>
+<rect x="211" y="70" width="591" height="27" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="211" y="70" width="413.7" height="27" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="855" y="91" fill="#00796f" font-size="18" font-weight="700" text-anchor="middle">70.0%</text>
+<text x="192" y="134" fill="#142b44" font-size="18" font-weight="600" text-anchor="end">逐图平均 · 乙</text>
+<rect x="211" y="113" width="591" height="27" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="211" y="113" width="354.59999999999997" height="27" rx="5" fill="#b65a26" stroke="none" stroke-width="2"/>
+<text x="855" y="134" fill="#b65a26" font-size="18" font-weight="700" text-anchor="middle">60.0%</text>
+<text x="192" y="177" fill="#142b44" font-size="18" font-weight="600" text-anchor="end">像素合计 · 甲</text>
+<rect x="211" y="156" width="591" height="27" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="211" y="156" width="316.9909090909091" height="27" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="855" y="177" fill="#00796f" font-size="18" font-weight="700" text-anchor="middle">53.6%</text>
+<text x="192" y="220" fill="#142b44" font-size="18" font-weight="600" text-anchor="end">像素合计 · 乙</text>
+<rect x="211" y="199" width="591" height="27" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="211" y="199" width="402.95454545454544" height="27" rx="5" fill="#b65a26" stroke="none" stroke-width="2"/>
+<text x="855" y="220" fill="#b65a26" font-size="18" font-weight="700" text-anchor="middle">68.2%</text>
+</g></svg>

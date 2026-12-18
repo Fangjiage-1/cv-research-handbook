@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 365" width="920" height="365" role="img"><title>极窄目标在裁剪后剩一列</title><g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="920" height="365" rx="14" fill="#f6f9fb" stroke="none" stroke-width="2"/>
+<rect x="22" y="18" width="82" height="33" rx="8" fill="#142b44" stroke="none" stroke-width="2"/>
+<text x="63" y="42" fill="white" font-size="18" font-weight="700" text-anchor="middle">P42</text>
+<text x="122" y="42" fill="#142b44" font-size="22" font-weight="700" text-anchor="start">极窄目标在裁剪后剩一列</text>
+<rect x="92.66666666666666" y="85.0" width="290.6666666666667" height="218.0" rx="1" fill="white" stroke="#e4edf2" stroke-width="2"/>
+<rect x="217.5625" y="107.70833333333334" width="124.89583333333334" height="158.95833333333334" rx="1" fill="#c4eae2" stroke="#00796f" stroke-width="2"/>
+<rect x="210.75" y="119.0625" width="9.083333333333334" height="113.54166666666667" rx="1" fill="none" stroke="#b65a26" stroke-width="3"/>
+<text x="236" y="73" fill="#142b44" font-size="16" font-weight="700" text-anchor="middle">中心加宽高</text>
+<rect x="538.6666666666666" y="85.0" width="290.6666666666667" height="218.0" rx="1" fill="white" stroke="#e4edf2" stroke-width="2"/>
+<rect x="663.5625" y="107.70833333333334" width="124.89583333333334" height="158.95833333333334" rx="1" fill="#c4eae2" stroke="#00796f" stroke-width="2"/>
+<rect x="661.2916666666666" y="175.83333333333334" width="9.083333333333334" height="113.54166666666667" rx="1" fill="none" stroke="#b65a26" stroke-width="3"/>
+<text x="682" y="73" fill="#142b44" font-size="16" font-weight="700" text-anchor="middle">左上加宽高</text>
+<text x="28" y="346" fill="#496479" font-size="16" font-weight="400" text-anchor="start">浅绿色为裁剪窗口，橙线为原始框。框可超出画布，面积只计算窗口内的部分。</text>
+</g></svg>

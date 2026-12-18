@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 297" width="940" height="297" role="img"><title>连续边界和离散格子</title><g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="940" height="297" rx="14" fill="#f6f9fb" stroke="none" stroke-width="2"/>
+<rect x="22" y="18" width="82" height="33" rx="8" fill="#142b44" stroke="none" stroke-width="2"/>
+<text x="63" y="42" fill="white" font-size="18" font-weight="700" text-anchor="middle">C08</text>
+<text x="122" y="42" fill="#142b44" font-size="22" font-weight="700" text-anchor="start">连续边界和离散格子</text>
+<text x="28" y="274" fill="#496479" font-size="17" font-weight="500" text-anchor="start">横向取第 2、3、4、5 列，纵向取第 1、2、3 行。浅绿色格子一共 12 个。</text>
+<rect x="74" y="68" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="74" y="97" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="74" y="126" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="74" y="155" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="74" y="184" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="74" y="213" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="107" y="68" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="107" y="97" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="107" y="126" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="107" y="155" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="107" y="184" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="107" y="213" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="140" y="68" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="140" y="97" width="30" height="26" rx="3" fill="#c4eae2" stroke="none" stroke-width="2"/>
+<rect x="140" y="126" width="30" height="26" rx="3" fill="#c4eae2" stroke="none" stroke-width="2"/>
+<rect x="140" y="155" width="30" height="26" rx="3" fill="#c4eae2" stroke="none" stroke-width="2"/>
+<rect x="140" y="184" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="140" y="213" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="173" y="68" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="173" y="97" width="30" height="26" rx="3" fill="#c4eae2" stroke="none" stroke-width="2"/>
+<rect x="173" y="126" width="30" height="26" rx="3" fill="#c4eae2" stroke="none" stroke-width="2"/>
+<rect x="173" y="155" width="30" height="26" rx="3" fill="#c4eae2" stroke="none" stroke-width="2"/>
+<rect x="173" y="184" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="173" y="213" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="206" y="68" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="206" y="97" width="30" height="26" rx="3" fill="#c4eae2" stroke="none" stroke-width="2"/>
+<rect x="206" y="126" width="30" height="26" rx="3" fill="#c4eae2" stroke="none" stroke-width="2"/>
+<rect x="206" y="155" width="30" height="26" rx="3" fill="#c4eae2" stroke="none" stroke-width="2"/>
+<rect x="206" y="184" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="206" y="213" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="239" y="68" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="239" y="97" width="30" height="26" rx="3" fill="#c4eae2" stroke="none" stroke-width="2"/>
+<rect x="239" y="126" width="30" height="26" rx="3" fill="#c4eae2" stroke="none" stroke-width="2"/>
+<rect x="239" y="155" width="30" height="26" rx="3" fill="#c4eae2" stroke="none" stroke-width="2"/>
+<rect x="239" y="184" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="239" y="213" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="272" y="68" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="272" y="97" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="272" y="126" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="272" y="155" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="272" y="184" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="272" y="213" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="305" y="68" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="305" y="97" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="305" y="126" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="305" y="155" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="305" y="184" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="305" y="213" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="338" y="68" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="338" y="97" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="338" y="126" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="338" y="155" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="338" y="184" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="338" y="213" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="371" y="68" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="371" y="97" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="371" y="126" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="371" y="155" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="371" y="184" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="371" y="213" width="30" height="26" rx="3" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="138" y="95" width="132" height="87" rx="0" fill="none" stroke="#00796f" stroke-width="2"/>
+<text x="498" y="98" fill="#142b44" font-size="21" font-weight="600" text-anchor="start">左上角  (2, 1)</text>
+<text x="498" y="138" fill="#142b44" font-size="21" font-weight="600" text-anchor="start">右下边界  (6, 4)</text>
+<text x="498" y="178" fill="#142b44" font-size="21" font-weight="600" text-anchor="start">宽 × 高 = 4 × 3</text>
+<text x="498" y="218" fill="#00796f" font-size="21" font-weight="600" text-anchor="start">面积 = 12</text>
+</g></svg>

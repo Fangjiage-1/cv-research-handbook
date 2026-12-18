@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 337" width="920" height="337" role="img"><title>相互混淆还是单向吞并</title><g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="920" height="337" rx="14" fill="#f6f9fb" stroke="none" stroke-width="2"/>
+<rect x="22" y="18" width="82" height="33" rx="8" fill="#142b44" stroke="none" stroke-width="2"/>
+<text x="63" y="42" fill="white" font-size="18" font-weight="700" text-anchor="middle">P09</text>
+<text x="122" y="42" fill="#142b44" font-size="22" font-weight="700" text-anchor="start">相互混淆还是单向吞并</text>
+<text x="240" y="84" fill="#496479" font-size="17" font-weight="700" text-anchor="middle">甲  /  各真实类别的预测去向</text>
+<text x="116" y="154" fill="#142b44" font-size="16" font-weight="500" text-anchor="end">瓦顶</text>
+<text x="176" y="117" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">瓦顶</text>
+<rect x="126" y="129" width="97" height="41" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="175" y="156" fill="white" font-size="20" font-weight="700" text-anchor="middle">21</text>
+<text x="278" y="117" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">平顶</text>
+<rect x="228" y="129" width="97" height="41" rx="5" fill="#fae2cf" stroke="none" stroke-width="2"/>
+<text x="277" y="156" fill="#142b44" font-size="20" font-weight="700" text-anchor="middle">8</text>
+<text x="380" y="117" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">阴影</text>
+<rect x="330" y="129" width="97" height="41" rx="5" fill="#fae2cf" stroke="none" stroke-width="2"/>
+<text x="379" y="156" fill="#142b44" font-size="20" font-weight="700" text-anchor="middle">1</text>
+<text x="116" y="207" fill="#142b44" font-size="16" font-weight="500" text-anchor="end">平顶</text>
+<rect x="126" y="182" width="97" height="41" rx="5" fill="#fae2cf" stroke="none" stroke-width="2"/>
+<text x="175" y="209" fill="#142b44" font-size="20" font-weight="700" text-anchor="middle">7</text>
+<rect x="228" y="182" width="97" height="41" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="277" y="209" fill="white" font-size="20" font-weight="700" text-anchor="middle">22</text>
+<rect x="330" y="182" width="97" height="41" rx="5" fill="#fae2cf" stroke="none" stroke-width="2"/>
+<text x="379" y="209" fill="#142b44" font-size="20" font-weight="700" text-anchor="middle">1</text>
+<text x="116" y="260" fill="#142b44" font-size="16" font-weight="500" text-anchor="end">阴影</text>
+<rect x="126" y="235" width="97" height="41" rx="5" fill="#fae2cf" stroke="none" stroke-width="2"/>
+<text x="175" y="262" fill="#142b44" font-size="20" font-weight="700" text-anchor="middle">2</text>
+<rect x="228" y="235" width="97" height="41" rx="5" fill="#fae2cf" stroke="none" stroke-width="2"/>
+<text x="277" y="262" fill="#142b44" font-size="20" font-weight="700" text-anchor="middle">2</text>
+<rect x="330" y="235" width="97" height="41" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="379" y="262" fill="white" font-size="20" font-weight="700" text-anchor="middle">6</text>
+<text x="676" y="84" fill="#496479" font-size="17" font-weight="700" text-anchor="middle">乙  /  各真实类别的预测去向</text>
+<text x="552" y="154" fill="#142b44" font-size="16" font-weight="500" text-anchor="end">瓦顶</text>
+<text x="612" y="117" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">瓦顶</text>
+<rect x="562" y="129" width="97" height="41" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="611" y="156" fill="white" font-size="20" font-weight="700" text-anchor="middle">27</text>
+<text x="714" y="117" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">平顶</text>
+<rect x="664" y="129" width="97" height="41" rx="5" fill="#fae2cf" stroke="none" stroke-width="2"/>
+<text x="713" y="156" fill="#142b44" font-size="20" font-weight="700" text-anchor="middle">2</text>
+<text x="816" y="117" fill="#496479" font-size="16" font-weight="400" text-anchor="middle">阴影</text>
+<rect x="766" y="129" width="97" height="41" rx="5" fill="#fae2cf" stroke="none" stroke-width="2"/>
+<text x="815" y="156" fill="#142b44" font-size="20" font-weight="700" text-anchor="middle">1</text>
+<text x="552" y="207" fill="#142b44" font-size="16" font-weight="500" text-anchor="end">平顶</text>
+<rect x="562" y="182" width="97" height="41" rx="5" fill="#fae2cf" stroke="none" stroke-width="2"/>
+<text x="611" y="209" fill="#142b44" font-size="20" font-weight="700" text-anchor="middle">12</text>
+<rect x="664" y="182" width="97" height="41" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="713" y="209" fill="white" font-size="20" font-weight="700" text-anchor="middle">17</text>
+<rect x="766" y="182" width="97" height="41" rx="5" fill="#fae2cf" stroke="none" stroke-width="2"/>
+<text x="815" y="209" fill="#142b44" font-size="20" font-weight="700" text-anchor="middle">1</text>
+<text x="552" y="260" fill="#142b44" font-size="16" font-weight="500" text-anchor="end">阴影</text>
+<rect x="562" y="235" width="97" height="41" rx="5" fill="#fae2cf" stroke="none" stroke-width="2"/>
+<text x="611" y="262" fill="#142b44" font-size="20" font-weight="700" text-anchor="middle">1</text>
+<rect x="664" y="235" width="97" height="41" rx="5" fill="#fae2cf" stroke="none" stroke-width="2"/>
+<text x="713" y="262" fill="#142b44" font-size="20" font-weight="700" text-anchor="middle">1</text>
+<rect x="766" y="235" width="97" height="41" rx="5" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="815" y="262" fill="white" font-size="20" font-weight="700" text-anchor="middle">8</text>
+<text x="28" y="318" fill="#496479" font-size="16" font-weight="400" text-anchor="start">行是真值，列是预测。数字为个数，颜色按行内占比区分。空行不参与平均召回。</text>
+</g></svg>

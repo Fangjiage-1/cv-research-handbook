@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 277" width="920" height="277" role="img"><title>宽幅图像使注意力矩阵膨胀</title><g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="920" height="277" rx="14" fill="#f6f9fb" stroke="none" stroke-width="2"/>
+<rect x="22" y="18" width="82" height="33" rx="8" fill="#142b44" stroke="none" stroke-width="2"/>
+<text x="63" y="42" fill="white" font-size="18" font-weight="700" text-anchor="middle">P27</text>
+<text x="122" y="42" fill="#142b44" font-size="22" font-weight="700" text-anchor="start">宽幅图像使注意力矩阵膨胀</text>
+<text x="886" y="40" fill="#b65a26" font-size="16" font-weight="700" text-anchor="end">■ 可见块数</text>
+<text x="717" y="40" fill="#00796f" font-size="16" font-weight="700" text-anchor="end">■ 图块数</text>
+<text x="155" y="91" fill="#142b44" font-size="17" font-weight="500" text-anchor="end">完整块</text>
+<rect x="178" y="68" width="610" height="15" rx="4" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="178" y="68" width="152.5" height="15" rx="4" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="800" y="82" fill="#00796f" font-size="15" font-weight="700" text-anchor="start">768</text>
+<rect x="178" y="89" width="610" height="15" rx="4" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="178" y="89" width="38.125" height="15" rx="4" fill="#b65a26" stroke="none" stroke-width="2"/>
+<text x="800" y="103" fill="#b65a26" font-size="15" font-weight="700" text-anchor="start">192</text>
+<text x="155" y="144" fill="#142b44" font-size="17" font-weight="500" text-anchor="end">补齐边缘</text>
+<rect x="178" y="121" width="610" height="15" rx="4" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="178" y="121" width="152.5" height="15" rx="4" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="800" y="135" fill="#00796f" font-size="15" font-weight="700" text-anchor="start">768</text>
+<rect x="178" y="142" width="610" height="15" rx="4" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="178" y="142" width="38.125" height="15" rx="4" fill="#b65a26" stroke="none" stroke-width="2"/>
+<text x="800" y="156" fill="#b65a26" font-size="15" font-weight="700" text-anchor="start">192</text>
+<text x="155" y="197" fill="#142b44" font-size="17" font-weight="500" text-anchor="end">半宽补齐</text>
+<rect x="178" y="174" width="610" height="15" rx="4" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="178" y="174" width="610.0" height="15" rx="4" fill="#00796f" stroke="none" stroke-width="2"/>
+<text x="800" y="188" fill="#00796f" font-size="15" font-weight="700" text-anchor="start">3072</text>
+<rect x="178" y="195" width="610" height="15" rx="4" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="178" y="195" width="152.5" height="15" rx="4" fill="#b65a26" stroke="none" stroke-width="2"/>
+<text x="800" y="209" fill="#b65a26" font-size="15" font-weight="700" text-anchor="start">768</text>
+<text x="28" y="258" fill="#496479" font-size="16" font-weight="400" text-anchor="start">可见块按总数的四分之一向下取整。另有一个汇总位置，不在彩条内。</text>
+</g></svg>

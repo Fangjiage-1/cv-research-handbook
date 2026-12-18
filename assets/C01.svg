@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 297" width="940" height="297" role="img"><title>找出更靠左的点</title><g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="940" height="297" rx="14" fill="#f6f9fb" stroke="none" stroke-width="2"/>
+<rect x="22" y="18" width="82" height="33" rx="8" fill="#142b44" stroke="none" stroke-width="2"/>
+<text x="63" y="42" fill="white" font-size="18" font-weight="700" text-anchor="middle">C01</text>
+<text x="122" y="42" fill="#142b44" font-size="22" font-weight="700" text-anchor="start">找出更靠左的点</text>
+<text x="28" y="274" fill="#496479" font-size="17" font-weight="500" text-anchor="start">左上角记作 (0,0)，横坐标向右递增。最后一幅图需要提前约定并列时的处理方式。</text>
+<rect x="76" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<circle cx="95" cy="87" r="11" fill="#00796f"/>
+<rect x="76" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="76" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="117" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="117" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="117" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="158" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="158" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="158" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="199" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="199" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="199" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="240" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="240" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="240" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<circle cx="259" cy="169" r="11" fill="#00796f"/>
+<text x="176" y="224" fill="#142b44" font-size="18" font-weight="600" text-anchor="middle">两个点</text>
+<rect x="372" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="372" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="372" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="413" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="413" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="413" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="454" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="454" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="454" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="495" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="495" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<circle cx="514" cy="128" r="11" fill="#00796f"/>
+<rect x="495" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="536" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="536" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="536" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<text x="472" y="224" fill="#142b44" font-size="18" font-weight="600" text-anchor="middle">只剩一点</text>
+<rect x="668" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="668" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="668" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="709" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="709" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="709" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="750" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<circle cx="769" cy="87" r="11" fill="#00796f"/>
+<rect x="750" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="750" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<circle cx="769" cy="169" r="11" fill="#00796f"/>
+<rect x="791" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="791" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="791" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="832" y="68" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="832" y="109" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<rect x="832" y="150" width="38" height="38" rx="5" fill="#e4edf2" stroke="none" stroke-width="2"/>
+<text x="768" y="224" fill="#142b44" font-size="18" font-weight="600" text-anchor="middle">横坐标并列</text>
+</g></svg>
